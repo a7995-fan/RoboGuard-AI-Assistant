@@ -1,0 +1,88 @@
+2026-03-10 16:07:08,784 - agent - INFO - config_manager.py:45 - 加载配置文件成功: rag - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/rag.yml
+2026-03-10 16:07:08,786 - agent - INFO - config_manager.py:45 - 加载配置文件成功: chroma - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/chroma.yml
+2026-03-10 16:07:08,786 - agent - INFO - config_manager.py:45 - 加载配置文件成功: prompts - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/prompts.yml
+2026-03-10 16:07:08,787 - agent - INFO - config_manager.py:45 - 加载配置文件成功: agent - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/agent.yml
+2026-03-10 16:07:08,787 - agent - INFO - config_manager.py:111 - 配置 rag 验证通过
+2026-03-10 16:07:08,787 - agent - INFO - config_manager.py:111 - 配置 chroma 验证通过
+2026-03-10 16:07:08,787 - agent - INFO - config_manager.py:111 - 配置 prompts 验证通过
+2026-03-10 16:07:08,787 - agent - INFO - config_manager.py:111 - 配置 agent 验证通过
+2026-03-10 16:10:16,367 - agent - INFO - config_manager.py:45 - 加载配置文件成功: rag - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/rag.yml
+2026-03-10 16:10:16,368 - agent - INFO - config_manager.py:45 - 加载配置文件成功: chroma - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/chroma.yml
+2026-03-10 16:10:16,368 - agent - INFO - config_manager.py:45 - 加载配置文件成功: prompts - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/prompts.yml
+2026-03-10 16:10:16,369 - agent - INFO - config_manager.py:45 - 加载配置文件成功: agent - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/agent.yml
+2026-03-10 16:10:16,369 - agent - INFO - config_manager.py:113 - 配置 rag 验证通过
+2026-03-10 16:10:16,369 - agent - INFO - config_manager.py:113 - 配置 chroma 验证通过
+2026-03-10 16:10:16,369 - agent - INFO - config_manager.py:113 - 配置 prompts 验证通过
+2026-03-10 16:10:16,369 - agent - INFO - config_manager.py:113 - 配置 agent 验证通过
+2026-03-10 16:11:26,493 - agent - INFO - config_manager.py:45 - 加载配置文件成功: rag - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/rag.yml
+2026-03-10 16:11:26,494 - agent - INFO - config_manager.py:45 - 加载配置文件成功: chroma - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/chroma.yml
+2026-03-10 16:11:26,495 - agent - INFO - config_manager.py:45 - 加载配置文件成功: prompts - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/prompts.yml
+2026-03-10 16:11:26,495 - agent - INFO - config_manager.py:45 - 加载配置文件成功: agent - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/agent.yml
+2026-03-10 16:11:26,495 - agent - INFO - config_manager.py:113 - 配置 rag 验证通过
+2026-03-10 16:11:26,495 - agent - INFO - config_manager.py:113 - 配置 chroma 验证通过
+2026-03-10 16:11:26,495 - agent - INFO - config_manager.py:113 - 配置 prompts 验证通过
+2026-03-10 16:11:26,495 - agent - INFO - config_manager.py:113 - 配置 agent 验证通过
+2026-03-10 16:26:24,854 - agent - INFO - config_manager.py:45 - 加载配置文件成功: rag - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/rag.yml
+2026-03-10 16:26:24,856 - agent - INFO - config_manager.py:45 - 加载配置文件成功: chroma - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/chroma.yml
+2026-03-10 16:26:24,856 - agent - INFO - config_manager.py:45 - 加载配置文件成功: prompts - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/prompts.yml
+2026-03-10 16:26:24,856 - agent - INFO - config_manager.py:45 - 加载配置文件成功: agent - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/agent.yml
+2026-03-10 16:26:24,856 - agent - INFO - config_manager.py:113 - 配置 rag 验证通过
+2026-03-10 16:26:24,856 - agent - INFO - config_manager.py:113 - 配置 chroma 验证通过
+2026-03-10 16:26:24,856 - agent - INFO - config_manager.py:113 - 配置 prompts 验证通过
+2026-03-10 16:26:24,857 - agent - INFO - config_manager.py:113 - 配置 agent 验证通过
+2026-03-10 16:26:29,563 - agent - INFO - config_manager.py:45 - 加载配置文件成功: rag - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/rag.yml
+2026-03-10 16:26:29,565 - agent - INFO - config_manager.py:45 - 加载配置文件成功: chroma - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/chroma.yml
+2026-03-10 16:26:29,565 - agent - INFO - config_manager.py:45 - 加载配置文件成功: prompts - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/prompts.yml
+2026-03-10 16:26:29,565 - agent - INFO - config_manager.py:45 - 加载配置文件成功: agent - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/agent.yml
+2026-03-10 16:26:29,565 - agent - INFO - config_manager.py:113 - 配置 rag 验证通过
+2026-03-10 16:26:29,565 - agent - INFO - config_manager.py:113 - 配置 chroma 验证通过
+2026-03-10 16:26:29,565 - agent - INFO - config_manager.py:113 - 配置 prompts 验证通过
+2026-03-10 16:26:29,565 - agent - INFO - config_manager.py:113 - 配置 agent 验证通过
+2026-03-10 16:27:13,382 - agent - INFO - config_manager.py:45 - 加载配置文件成功: rag - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/rag.yml
+2026-03-10 16:27:13,383 - agent - INFO - config_manager.py:45 - 加载配置文件成功: chroma - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/chroma.yml
+2026-03-10 16:27:13,383 - agent - INFO - config_manager.py:45 - 加载配置文件成功: prompts - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/prompts.yml
+2026-03-10 16:27:13,384 - agent - INFO - config_manager.py:45 - 加载配置文件成功: agent - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/agent.yml
+2026-03-10 16:27:13,384 - agent - INFO - config_manager.py:113 - 配置 rag 验证通过
+2026-03-10 16:27:13,384 - agent - INFO - config_manager.py:113 - 配置 chroma 验证通过
+2026-03-10 16:27:13,384 - agent - INFO - config_manager.py:113 - 配置 prompts 验证通过
+2026-03-10 16:27:13,384 - agent - INFO - config_manager.py:113 - 配置 agent 验证通过
+2026-03-10 18:21:54,866 - agent - INFO - config_manager.py:45 - 加载配置文件成功: rag - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/rag.yml
+2026-03-10 18:21:54,867 - agent - INFO - config_manager.py:45 - 加载配置文件成功: chroma - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/chroma.yml
+2026-03-10 18:21:54,868 - agent - INFO - config_manager.py:45 - 加载配置文件成功: prompts - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/prompts.yml
+2026-03-10 18:21:54,868 - agent - INFO - config_manager.py:45 - 加载配置文件成功: agent - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/agent.yml
+2026-03-10 18:21:54,868 - agent - INFO - config_manager.py:113 - 配置 rag 验证通过
+2026-03-10 18:21:54,868 - agent - INFO - config_manager.py:113 - 配置 chroma 验证通过
+2026-03-10 18:21:54,868 - agent - INFO - config_manager.py:113 - 配置 prompts 验证通过
+2026-03-10 18:21:54,868 - agent - INFO - config_manager.py:113 - 配置 agent 验证通过
+2026-03-10 18:21:56,907 - agent - INFO - vector_store.py:38 - 初始化Chroma向量存储耗时: 0.47秒
+2026-03-10 18:21:56,911 - agent - INFO - rag_service.py:56 - 初始化RagSummarizeService耗时: 0.48秒
+2026-03-10 18:21:56,949 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-10 18:21:56,949 - agent - DEBUG - middleware.py:69 - [log_before_model]HumanMessage | 你好，我想了解一下扫地机器人
+2026-03-10 18:21:59,602 - agent - INFO - middleware.py:33 - [tool monitor]执行工具：rag_summarize
+2026-03-10 18:21:59,603 - agent - INFO - middleware.py:34 - [tool monitor]传入参数：{'query': '扫地机器人介绍'}
+2026-03-10 18:21:59,872 - agent - ERROR - vector_store.py:88 - 缓存检索失败: Collection.query() got an unexpected keyword argument 'score_threshold'
+2026-03-10 18:21:59,872 - agent - INFO - rag_service.py:92 - 检索文档耗时: 0.27秒，返回 0 个结果
+2026-03-10 18:22:02,929 - agent - INFO - rag_service.py:131 - RAG总结耗时: 3.33秒
+2026-03-10 18:22:02,930 - agent - INFO - middleware.py:37 - [tool monitor]工具rag_summarize调用成功
+2026-03-10 18:22:02,931 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-10 18:22:02,932 - agent - DEBUG - middleware.py:69 - [log_before_model]ToolMessage | 扫地机器人是一种智能家用清洁设备，能够自动清扫地面灰尘、碎屑等杂物，通常具备自动导航、避障、回充等功能，部分型号还支持拖地和智能APP控制。
+2026-03-10 18:22:13,474 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-10 18:22:13,474 - agent - DEBUG - middleware.py:69 - [log_before_model]HumanMessage | 小户型适合哪些扫地机器人？
+2026-03-10 18:22:23,079 - agent - INFO - middleware.py:33 - [tool monitor]执行工具：rag_summarize
+2026-03-10 18:22:23,080 - agent - INFO - middleware.py:34 - [tool monitor]传入参数：{'query': '小户型适合的扫地机器人 选购指南'}
+2026-03-10 18:22:23,355 - agent - ERROR - vector_store.py:88 - 缓存检索失败: Collection.query() got an unexpected keyword argument 'score_threshold'
+2026-03-10 18:22:23,355 - agent - INFO - rag_service.py:92 - 检索文档耗时: 0.27秒，返回 0 个结果
+2026-03-10 18:22:25,539 - agent - INFO - rag_service.py:131 - RAG总结耗时: 2.46秒
+2026-03-10 18:22:25,539 - agent - INFO - middleware.py:37 - [tool monitor]工具rag_summarize调用成功
+2026-03-10 18:22:25,541 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-10 18:22:25,541 - agent - DEBUG - middleware.py:69 - [log_before_model]ToolMessage | 小户型适合选择体积小巧、续航适中、具备智能导航和避障功能的扫地机器人，优先考虑支持APP控制、自动回充及清扫路径规划的产品，以提升清洁效率并适应有限空间。
+2026-03-10 18:22:37,169 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-10 18:22:37,169 - agent - DEBUG - middleware.py:69 - [log_before_model]HumanMessage | 它们的价格大概是多少？
+2026-03-10 18:22:41,532 - agent - INFO - middleware.py:33 - [tool monitor]执行工具：rag_summarize
+2026-03-10 18:22:41,532 - agent - INFO - middleware.py:34 - [tool monitor]传入参数：{'query': '小户型扫地机器人价格区间 主流品牌价格'}
+2026-03-10 18:22:41,840 - agent - ERROR - vector_store.py:88 - 缓存检索失败: Collection.query() got an unexpected keyword argument 'score_threshold'
+2026-03-10 18:22:41,841 - agent - INFO - rag_service.py:92 - 检索文档耗时: 0.31秒，返回 0 个结果
+2026-03-10 18:22:43,719 - agent - INFO - rag_service.py:131 - RAG总结耗时: 2.19秒
+2026-03-10 18:22:43,720 - agent - INFO - middleware.py:37 - [tool monitor]工具rag_summarize调用成功
+2026-03-10 18:22:43,721 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-10 18:22:43,721 - agent - DEBUG - middleware.py:69 - [log_before_model]ToolMessage | 小户型扫地机器人价格区间通常在1000元至3000元之间，主流品牌如科沃斯、石头、小米、云鲸等在此区间内均有产品布局。

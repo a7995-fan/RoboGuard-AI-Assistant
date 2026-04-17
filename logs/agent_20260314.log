@@ -1,0 +1,79 @@
+2026-03-14 10:48:41,902 - agent - INFO - config_manager.py:45 - 加载配置文件成功: rag - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/rag.yml
+2026-03-14 10:48:41,905 - agent - INFO - config_manager.py:45 - 加载配置文件成功: chroma - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/chroma.yml
+2026-03-14 10:48:41,907 - agent - INFO - config_manager.py:45 - 加载配置文件成功: prompts - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/prompts.yml
+2026-03-14 10:48:41,910 - agent - INFO - config_manager.py:45 - 加载配置文件成功: agent - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/agent.yml
+2026-03-14 10:48:41,912 - agent - INFO - config_manager.py:113 - 配置 rag 验证通过
+2026-03-14 10:48:41,912 - agent - INFO - config_manager.py:113 - 配置 chroma 验证通过
+2026-03-14 10:48:41,913 - agent - INFO - config_manager.py:113 - 配置 prompts 验证通过
+2026-03-14 10:48:41,913 - agent - INFO - config_manager.py:113 - 配置 agent 验证通过
+2026-03-14 10:48:45,796 - agent - INFO - vector_store.py:38 - 初始化Chroma向量存储耗时: 0.71秒
+2026-03-14 10:48:45,800 - agent - INFO - rag_service.py:56 - 初始化RagSummarizeService耗时: 0.72秒
+2026-03-14 10:49:15,803 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-14 10:49:15,804 - agent - DEBUG - middleware.py:69 - [log_before_model]HumanMessage | 你好，我想买一个扫地机器人，有什么推荐
+2026-03-14 10:49:26,013 - agent - INFO - middleware.py:33 - [tool monitor]执行工具：rag_summarize
+2026-03-14 10:49:26,014 - agent - INFO - middleware.py:34 - [tool monitor]传入参数：{'query': '扫地机器人选购指南'}
+2026-03-14 10:49:27,561 - agent - ERROR - vector_store.py:88 - 缓存检索失败: Collection.query() got an unexpected keyword argument 'score_threshold'
+2026-03-14 10:49:27,561 - agent - INFO - rag_service.py:92 - 检索文档耗时: 1.54秒，返回 0 个结果
+2026-03-14 10:49:37,350 - agent - INFO - rag_service.py:131 - RAG总结耗时: 11.33秒
+2026-03-14 10:49:37,352 - agent - INFO - middleware.py:37 - [tool monitor]工具rag_summarize调用成功
+2026-03-14 10:49:39,999 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-14 10:49:39,999 - agent - DEBUG - middleware.py:69 - [log_before_model]ToolMessage | 选购扫地机器人时应关注以下要点：一是导航系统，优选采用激光或视觉导航以实现精准建图和路径规划；二是吸力大小，通常2000Pa以上可有效清洁地面灰尘和碎屑；三是电池续航，建议选择续航时间在90分钟以上的机型以覆盖大户型；四是尘盒容量，一般0.5L以上可减少清理频率；五是智能功能，如APP控制、语音助手兼容、自动回充和断点续扫等；六是边刷与滚刷设计，影响对墙角和缝隙的清洁效果；七是噪音水平，低于65分贝较为安静；八是品牌与售后，优先考虑市场口碑好、服务网络完善的品牌。
+2026-03-14 10:50:12,494 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-14 10:50:12,495 - agent - DEBUG - middleware.py:69 - [log_before_model]HumanMessage | 如何选择适合自己的扫地机器人？
+2026-03-14 10:50:15,362 - agent - INFO - middleware.py:33 - [tool monitor]执行工具：rag_summarize
+2026-03-14 10:50:15,362 - agent - INFO - middleware.py:34 - [tool monitor]传入参数：{'query': '如何选择适合自己的扫地机器人'}
+2026-03-14 10:50:16,614 - agent - ERROR - vector_store.py:88 - 缓存检索失败: Collection.query() got an unexpected keyword argument 'score_threshold'
+2026-03-14 10:50:16,614 - agent - INFO - rag_service.py:92 - 检索文档耗时: 1.25秒，返回 0 个结果
+2026-03-14 10:50:21,095 - agent - INFO - rag_service.py:131 - RAG总结耗时: 5.73秒
+2026-03-14 10:50:21,096 - agent - INFO - middleware.py:37 - [tool monitor]工具rag_summarize调用成功
+2026-03-14 10:50:22,669 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-14 10:50:22,669 - agent - DEBUG - middleware.py:69 - [log_before_model]ToolMessage | 根据参考资料，选择适合自己的扫地机器人应考虑以下因素：清洁能力（如吸力大小、是否支持扫拖一体）、智能导航技术（如激光导航或视觉导航）、电池续航时间、尘盒容量、是否支持APP控制及语音助手联动、噪音水平以及预算。同时需结合自身家居环境（如地面类型、房屋面积、是否有宠物）进行匹配。
+2026-03-14 19:14:59,625 - agent - INFO - config_manager.py:45 - 加载配置文件成功: rag - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/rag.yml
+2026-03-14 19:14:59,629 - agent - INFO - config_manager.py:45 - 加载配置文件成功: chroma - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/chroma.yml
+2026-03-14 19:14:59,632 - agent - INFO - config_manager.py:45 - 加载配置文件成功: prompts - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/prompts.yml
+2026-03-14 19:14:59,635 - agent - INFO - config_manager.py:45 - 加载配置文件成功: agent - D:\FilterManageMent\agent\AI大模型RAG与智能体开发_Agent项目\config/agent.yml
+2026-03-14 19:14:59,636 - agent - INFO - config_manager.py:113 - 配置 rag 验证通过
+2026-03-14 19:14:59,636 - agent - INFO - config_manager.py:113 - 配置 chroma 验证通过
+2026-03-14 19:14:59,636 - agent - INFO - config_manager.py:113 - 配置 prompts 验证通过
+2026-03-14 19:14:59,637 - agent - INFO - config_manager.py:113 - 配置 agent 验证通过
+2026-03-14 19:15:04,224 - agent - INFO - vector_store.py:38 - 初始化Chroma向量存储耗时: 0.61秒
+2026-03-14 19:15:04,229 - agent - INFO - rag_service.py:56 - 初始化RagSummarizeService耗时: 0.61秒
+2026-03-14 19:16:58,094 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-14 19:16:58,100 - agent - DEBUG - middleware.py:69 - [log_before_model]HumanMessage | 你好
+2026-03-14 19:17:03,279 - agent - ERROR - react_agent.py:72 - 执行查询失败: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-03-14 19:18:36,083 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-14 19:18:36,084 - agent - DEBUG - middleware.py:69 - [log_before_model]HumanMessage | 你有有什么功能
+2026-03-14 20:04:18,429 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-14 20:04:18,432 - agent - DEBUG - middleware.py:69 - [log_before_model]HumanMessage | 给我推荐一下比较好用的扫地机器人？
+2026-03-14 20:04:23,698 - agent - INFO - middleware.py:33 - [tool monitor]执行工具：rag_summarize
+2026-03-14 20:04:23,701 - agent - INFO - middleware.py:34 - [tool monitor]传入参数：{'query': '扫地机器人选购推荐'}
+2026-03-14 20:04:25,746 - agent - ERROR - vector_store.py:88 - 缓存检索失败: Collection.query() got an unexpected keyword argument 'score_threshold'
+2026-03-14 20:04:25,785 - agent - INFO - rag_service.py:92 - 检索文档耗时: 2.08秒，返回 0 个结果
+2026-03-14 20:04:30,655 - agent - INFO - rag_service.py:131 - RAG总结耗时: 6.95秒
+2026-03-14 20:04:30,657 - agent - INFO - middleware.py:37 - [tool monitor]工具rag_summarize调用成功
+2026-03-14 20:04:30,962 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-14 20:04:30,963 - agent - DEBUG - middleware.py:69 - [log_before_model]ToolMessage | 参考资料中未提供关于扫地机器人选购推荐的具体信息。
+2026-03-14 20:04:35,987 - agent - INFO - middleware.py:33 - [tool monitor]执行工具：rag_summarize
+2026-03-14 20:04:35,989 - agent - INFO - middleware.py:34 - [tool monitor]传入参数：{'query': '高性价比扫地机器人推荐'}
+2026-03-14 20:04:37,844 - agent - ERROR - vector_store.py:88 - 缓存检索失败: Collection.query() got an unexpected keyword argument 'score_threshold'
+2026-03-14 20:04:37,845 - agent - INFO - rag_service.py:92 - 检索文档耗时: 1.85秒，返回 0 个结果
+2026-03-14 20:04:40,330 - agent - INFO - rag_service.py:131 - RAG总结耗时: 4.34秒
+2026-03-14 20:04:40,331 - agent - INFO - middleware.py:37 - [tool monitor]工具rag_summarize调用成功
+2026-03-14 20:04:40,657 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-14 20:04:40,659 - agent - DEBUG - middleware.py:69 - [log_before_model]ToolMessage | 参考资料中未提供具体高性价比扫地机器人型号或推荐信息。
+2026-03-14 20:04:43,563 - agent - INFO - middleware.py:33 - [tool monitor]执行工具：rag_summarize
+2026-03-14 20:04:43,566 - agent - INFO - middleware.py:34 - [tool monitor]传入参数：{'query': '主流扫地机器人品牌及性能对比'}
+2026-03-14 20:04:45,005 - agent - ERROR - vector_store.py:88 - 缓存检索失败: Collection.query() got an unexpected keyword argument 'score_threshold'
+2026-03-14 20:04:45,006 - agent - INFO - rag_service.py:92 - 检索文档耗时: 1.44秒，返回 0 个结果
+2026-03-14 20:04:47,576 - agent - INFO - rag_service.py:131 - RAG总结耗时: 4.01秒
+2026-03-14 20:04:47,576 - agent - INFO - middleware.py:37 - [tool monitor]工具rag_summarize调用成功
+2026-03-14 20:04:47,937 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-14 20:04:47,938 - agent - DEBUG - middleware.py:69 - [log_before_model]ToolMessage | 参考资料中未提供关于主流扫地机器人品牌及性能对比的具体信息。
+2026-03-14 20:04:52,573 - agent - INFO - middleware.py:33 - [tool monitor]执行工具：rag_summarize
+2026-03-14 20:04:52,575 - agent - INFO - middleware.py:34 - [tool monitor]传入参数：{'query': '扫地机器人选购指南'}
+2026-03-14 20:04:54,176 - agent - ERROR - vector_store.py:88 - 缓存检索失败: Collection.query() got an unexpected keyword argument 'score_threshold'
+2026-03-14 20:04:54,177 - agent - INFO - rag_service.py:92 - 检索文档耗时: 1.60秒，返回 0 个结果
+2026-03-14 20:05:00,761 - agent - INFO - rag_service.py:131 - RAG总结耗时: 8.18秒
+2026-03-14 20:05:00,761 - agent - INFO - middleware.py:37 - [tool monitor]工具rag_summarize调用成功
+2026-03-14 20:05:03,468 - agent - INFO - middleware.py:65 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-14 20:05:03,470 - agent - DEBUG - middleware.py:69 - [log_before_model]ToolMessage | 选购扫地机器人时应关注以下要点：一是吸力大小，影响清洁能力；二是导航系统，主流为激光导航和视觉导航，决定路径规划效率；三是电池续航，一般需满足100分钟以上以覆盖大户型；四是尘盒容量，越大越减少清理频率；五是是否支持拖地功能及水箱类型；六是智能互联，如APP控制、语音助手兼容性；七是避障能力，高端机型配备结构光或3D避障；八是噪音水平，通常在60分贝以下较适宜；九是品牌售后与质保服务。
